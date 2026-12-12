@@ -1,165 +1,165 @@
 {
-  "checkedAt": "2026-12-11T15:17:54.913Z",
+  "checkedAt": "2026-12-12T09:42:48.678Z",
   "checks": [
-    {
-      "id": "historical-anton-chekhov-misery",
-      "sourceId": "historical-standard-ebooks",
-      "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/misery",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
     {
       "id": "historical-anton-chekhov-the-student",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/the-student",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-anton-chekhov-misery",
+      "sourceId": "historical-standard-ebooks",
+      "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/misery",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-anton-chekhov-the-darling",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/the-darling",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-anton-chekhov-the-lady-with-the-dog",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/the-lady-with-the-dog",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-anton-chekhov-the-bet",
-      "sourceId": "historical-standard-ebooks",
-      "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/the-bet",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-anton-chekhov-vanka",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/vanka",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-anton-chekhov-sleepy",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/sleepy",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-anton-chekhov-the-bet",
+      "sourceId": "historical-standard-ebooks",
+      "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/the-bet",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-anton-chekhov-the-kiss",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett/text/the-kiss",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-james-joyce-araby",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/james-joyce/dubliners/text/araby",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-james-joyce-eveline",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/james-joyce/dubliners/text/eveline",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-james-joyce-a-little-cloud",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/james-joyce/dubliners/text/a-little-cloud",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-james-joyce-the-dead",
       "sourceId": "historical-standard-ebooks",
       "url": "https://standardebooks.org/ebooks/james-joyce/dubliners/text/the-dead",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-w-e-b-du-bois-the-comet",
-      "sourceId": "historical-wikisource",
-      "url": "https://en.wikisource.org/wiki/Darkwater/Chapter_10",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-kurt-vonnegut-2-b-r-0-2-b",
-      "sourceId": "historical-wikisource",
-      "url": "https://en.wikisource.org/wiki/2_B_R_0_2_B",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-saki-the-open-window",
-      "sourceId": "historical-wikisource",
-      "url": "https://en.wikisource.org/wiki/Beasts_and_Super-Beasts/The_Open_Window",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-charlotte-perkins-gilman-the-yellow-wall-paper",
       "sourceId": "historical-wikisource",
       "url": "https://en.wikisource.org/wiki/The_Yellow_Wall-Paper",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-rabindranath-tagore-the-cabuliwallah",
+      "id": "historical-w-e-b-du-bois-the-comet",
       "sourceId": "historical-wikisource",
-      "url": "https://en.wikisource.org/wiki/The_Hungry_Stones_and_Other_Stories/The_Cabuliwallah",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "url": "https://en.wikisource.org/wiki/Darkwater/Chapter_10",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-f-scott-fitzgerald-the-curious-case-of-benjamin-button",
-      "sourceId": "historical-standard-ebooks",
-      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction/text/the-curious-case-of-benjamin-button",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "id": "historical-kurt-vonnegut-2-b-r-0-2-b",
+      "sourceId": "historical-wikisource",
+      "url": "https://en.wikisource.org/wiki/2_B_R_0_2_B",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-f-scott-fitzgerald-winter-dreams",
-      "sourceId": "historical-standard-ebooks",
-      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction/text/winter-dreams",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-f-scott-fitzgerald-the-offshore-pirate",
-      "sourceId": "historical-standard-ebooks",
-      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction/text/the-offshore-pirate",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-f-scott-fitzgerald-the-diamond-as-big-as-the-ritz",
-      "sourceId": "historical-standard-ebooks",
-      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction/text/the-diamond-as-big-as-the-ritz",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "id": "historical-saki-the-open-window",
+      "sourceId": "historical-wikisource",
+      "url": "https://en.wikisource.org/wiki/Beasts_and_Super-Beasts/The_Open_Window",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-kurt-vonnegut-the-big-trip-up-yonder",
       "sourceId": "historical-wikisource",
       "url": "https://en.wikisource.org/wiki/The_Big_Trip_Up_Yonder",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-rabindranath-tagore-the-cabuliwallah",
+      "sourceId": "historical-wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Hungry_Stones_and_Other_Stories/The_Cabuliwallah",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-f-scott-fitzgerald-winter-dreams",
+      "sourceId": "historical-standard-ebooks",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction/text/winter-dreams",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-f-scott-fitzgerald-the-curious-case-of-benjamin-button",
+      "sourceId": "historical-standard-ebooks",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction/text/the-curious-case-of-benjamin-button",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-f-scott-fitzgerald-the-diamond-as-big-as-the-ritz",
+      "sourceId": "historical-standard-ebooks",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction/text/the-diamond-as-big-as-the-ritz",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-f-scott-fitzgerald-the-offshore-pirate",
+      "sourceId": "historical-standard-ebooks",
+      "url": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction/text/the-offshore-pirate",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-o-henry-the-gift-of-the-magi",
       "sourceId": "historical-lit2go",
       "url": "https://etc.usf.edu/lit2go/131/the-four-million/2387/the-gift-of-the-magi/",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "The operation was aborted due to timeout",
       "retained": true
@@ -168,7 +168,7 @@
       "id": "historical-o-henry-the-cop-and-the-anthem",
       "sourceId": "historical-lit2go",
       "url": "https://etc.usf.edu/lit2go/131/the-four-million/2401/the-cop-and-the-anthem/",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "The operation was aborted due to timeout",
       "retained": true
@@ -177,151 +177,151 @@
       "id": "historical-o-henry-the-furnished-room",
       "sourceId": "historical-lit2go",
       "url": "https://etc.usf.edu/lit2go/131/the-four-million/2416/the-furnished-room/",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "The operation was aborted due to timeout",
       "retained": true
     },
     {
-      "id": "historical-f-scott-fitzgerald-the-cut-glass-bowl",
-      "sourceId": "historical-library-of-america",
-      "url": "https://storyoftheweek.loa.org/2009/12/cut-glass-bowl.html",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
+      "id": "historical-o-henry-springtime-la-carte",
+      "sourceId": "historical-lit2go",
+      "url": "https://etc.usf.edu/lit2go/131/the-four-million/2406/springtime-a-la-carte/",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": false,
+      "error": "The operation was aborted due to timeout",
+      "retained": true
     },
     {
       "id": "historical-f-scott-fitzgerald-bernice-bobs-her-hair",
       "sourceId": "historical-library-of-america",
       "url": "https://storyoftheweek.loa.org/2013/05/bernice-bobs-her-hair.html",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-edgar-allan-poe-the-cask-of-amontillado",
-      "sourceId": "historical-poe-society",
-      "url": "https://www.eapoe.org/works/reading/pt063r1.htm",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "id": "historical-f-scott-fitzgerald-the-cut-glass-bowl",
+      "sourceId": "historical-library-of-america",
+      "url": "https://storyoftheweek.loa.org/2009/12/cut-glass-bowl.html",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-edgar-allan-poe-the-tell-tale-heart",
       "sourceId": "historical-poe-society",
       "url": "https://www.eapoe.org/works/reading/pt043r1.htm",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-edgar-allan-poe-the-black-cat",
       "sourceId": "historical-poe-society",
       "url": "https://www.eapoe.org/works/reading/pt044r1.htm",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-edgar-allan-poe-the-fall-of-the-house-of-usher",
-      "sourceId": "historical-poe-society",
-      "url": "https://www.eapoe.org/works/reading/pt025r1.htm",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-edgar-allan-poe-the-pit-and-the-pendulum",
       "sourceId": "historical-poe-society",
       "url": "https://www.eapoe.org/works/tales/pitpdmc.htm",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-o-henry-springtime-la-carte",
-      "sourceId": "historical-lit2go",
-      "url": "https://etc.usf.edu/lit2go/131/the-four-million/2406/springtime-a-la-carte/",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": false,
-      "error": "The operation was aborted due to timeout",
-      "retained": true
-    },
-    {
-      "id": "historical-george-eliot-brother-jacob",
-      "sourceId": "historical-george-eliot",
-      "url": "https://georgeeliotarchive.org/items/show/592",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "id": "historical-edgar-allan-poe-the-cask-of-amontillado",
+      "sourceId": "historical-poe-society",
+      "url": "https://www.eapoe.org/works/reading/pt063r1.htm",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-kate-chopin-the-story-of-an-hour",
-      "sourceId": "historical-kate-chopin",
-      "url": "https://www.katechopin.org/story-hour/",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "id": "historical-edgar-allan-poe-the-fall-of-the-house-of-usher",
+      "sourceId": "historical-poe-society",
+      "url": "https://www.eapoe.org/works/reading/pt025r1.htm",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-george-eliot-the-lifted-veil",
       "sourceId": "historical-george-eliot",
       "url": "https://georgeeliotarchive.org/items/show/593",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-kate-chopin-d-sir-e-s-baby",
-      "sourceId": "historical-kate-chopin",
-      "url": "https://www.katechopin.org/desirees-baby-text/",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-kate-chopin-a-pair-of-silk-stockings",
-      "sourceId": "historical-kate-chopin",
-      "url": "https://www.katechopin.org/pdfs/Kate%20Chopin%2c%20A%20Pair%20of%20Silk%20Stockings.pdf",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-george-eliot-mr-gilfil-s-love-story",
-      "sourceId": "historical-george-eliot",
-      "url": "https://georgeeliotarchive.org/items/show/285",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-george-eliot-janet-s-repentance",
       "sourceId": "historical-george-eliot",
       "url": "https://georgeeliotarchive.org/items/show/286",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-kate-chopin-the-story-of-an-hour",
+      "sourceId": "historical-kate-chopin",
+      "url": "https://www.katechopin.org/story-hour/",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-kate-chopin-d-sir-e-s-baby",
+      "sourceId": "historical-kate-chopin",
+      "url": "https://www.katechopin.org/desirees-baby-text/",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-kate-chopin-a-pair-of-silk-stockings",
+      "sourceId": "historical-kate-chopin",
+      "url": "https://www.katechopin.org/pdfs/Kate%20Chopin%2c%20A%20Pair%20of%20Silk%20Stockings.pdf",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-george-eliot-brother-jacob",
+      "sourceId": "historical-george-eliot",
+      "url": "https://georgeeliotarchive.org/items/show/592",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-george-eliot-mr-gilfil-s-love-story",
+      "sourceId": "historical-george-eliot",
+      "url": "https://georgeeliotarchive.org/items/show/285",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-john-polidori-the-vampyre",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/Vamp.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-richard-f-walker-one-small-fix-for-mankind",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/OneSmal1414.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-saki-the-penance",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/Pena.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-pauline-moss-siren-call",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/SireCall1416.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-peter-watts-malak",
       "sourceId": "historical-peter-watts",
       "url": "https://www.rifters.com/real/shorts/PeterWatts_Malak.pdf",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "HTTP 401",
       "retained": true
@@ -330,7 +330,7 @@
       "id": "historical-peter-watts-the-island",
       "sourceId": "historical-peter-watts",
       "url": "https://www.rifters.com/real/shorts/PeterWatts_TheIsland.pdf",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "HTTP 401",
       "retained": true
@@ -339,7 +339,7 @@
       "id": "historical-peter-watts-ambassador",
       "sourceId": "historical-peter-watts",
       "url": "https://www.rifters.com/real/shorts/PeterWatts_Ambassador.pdf",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "HTTP 401",
       "retained": true
@@ -348,49 +348,49 @@
       "id": "historical-mark-twain-the-celebrated-jumping-frog-of-calaveras-county",
       "sourceId": "historical-uva-twain",
       "url": "https://twain.lib.virginia.edu/huckfinn/jumpfrog.html",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-mark-twain-a-true-story",
       "sourceId": "historical-uva-twain",
       "url": "https://twain.lib.virginia.edu/huckfinn/truest1.html",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-mark-twain-the-story-of-the-bad-little-boy",
       "sourceId": "historical-uva-twain",
       "url": "https://twain.lib.virginia.edu/tomsawye/mtbadboy.html",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-mark-twain-the-story-of-the-good-little-boy",
       "sourceId": "historical-uva-twain",
       "url": "https://twain.lib.virginia.edu/tomsawye/mtgoodboy.html",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-peter-watts-collateral",
       "sourceId": "historical-lightspeed",
       "url": "https://www.lightspeedmagazine.com/fiction/collateral/",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-ken-liu-mono-no-aware",
       "sourceId": "historical-lightspeed",
       "url": "https://www.lightspeedmagazine.com/fiction/mono-no-aware/",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-charles-w-chesnutt-the-goophered-grapevine",
       "sourceId": "historical-docsouth",
       "url": "https://docsouth.unc.edu/southlit/chesnuttconjure/conjure.html#conjure1",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "fetch failed",
       "retained": true
@@ -399,7 +399,7 @@
       "id": "historical-charles-w-chesnutt-po-sandy",
       "sourceId": "historical-docsouth",
       "url": "https://docsouth.unc.edu/southlit/chesnuttconjure/conjure.html#conjure36",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "fetch failed",
       "retained": true
@@ -408,40 +408,16 @@
       "id": "historical-charles-w-chesnutt-sis-becky-s-pickaninny",
       "sourceId": "historical-docsouth",
       "url": "https://docsouth.unc.edu/southlit/chesnuttconjure/conjure.html#conjure132",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": false,
       "error": "fetch failed",
       "retained": true
     },
     {
-      "id": "historical-eotw-d517002c87b0fe4f",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Lookfor1392.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true,
-      "discovered": true
-    },
-    {
-      "id": "historical-eotw-3ef9e1d3a95a6783",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/LookFor1398.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true,
-      "discovered": true
-    },
-    {
       "id": "historical-eotw-5d65a4d20345fc7f",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/JoyMoon1402.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true,
-      "discovered": true
-    },
-    {
-      "id": "historical-eotw-3f636975feabf035",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/STICSTON1397.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true,
       "discovered": true
     },
@@ -449,23 +425,7 @@
       "id": "historical-eotw-1633114d7799bd72",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/CharShop1415.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true,
-      "discovered": true
-    },
-    {
-      "id": "historical-eotw-570ae992ea84c085",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/TonyEric1407.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true,
-      "discovered": true
-    },
-    {
-      "id": "historical-eotw-d80866f875ee4ada",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/ProoPudd.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true,
       "discovered": true
     },
@@ -473,23 +433,79 @@
       "id": "historical-eotw-099745e360d01e9d",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/MontMani1242.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true,
       "discovered": true
     },
     {
-      "id": "historical-eotw-2a923c86a96994ed",
+      "id": "historical-eotw-570ae992ea84c085",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/GlosBrea.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/TonyEric1407.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true,
       "discovered": true
     },
     {
-      "id": "historical-eotw-f9f0a6d9701994c5",
+      "id": "historical-eotw-3f636975feabf035",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BoaWin.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/STICSTON1397.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true,
+      "discovered": true
+    },
+    {
+      "id": "historical-eotw-3ef9e1d3a95a6783",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/LookFor1398.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true,
+      "discovered": true
+    },
+    {
+      "id": "historical-eotw-d517002c87b0fe4f",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Lookfor1392.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true,
+      "discovered": true
+    },
+    {
+      "id": "historical-eotw-27cc416c97f547ca",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/FallNort.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true,
+      "discovered": true
+    },
+    {
+      "id": "historical-eotw-06e9eb87c8b8bfa3",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Shel1287.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true,
+      "discovered": true
+    },
+    {
+      "id": "historical-eotw-7a8ff88020c225c4",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/RachHous.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true,
+      "discovered": true
+    },
+    {
+      "id": "historical-eotw-9b24c99522bc0a4f",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/PulpFict1250.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true,
+      "discovered": true
+    },
+    {
+      "id": "historical-eotw-02180731f8d89763",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/ThinWe.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true,
       "discovered": true
     },
@@ -497,267 +513,252 @@
       "id": "historical-eotw-eb9fecc70c101b1d",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/NosKin.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true,
-      "discovered": true
-    },
-    {
-      "id": "historical-eotw-82efe4fd54131da5",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/MindPixi1092.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-eotw-784888984118f971",
+      "id": "historical-eotw-f9f0a6d9701994c5",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/ThreDese1029.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BoaWin.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-d80866f875ee4ada",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/ProoPudd.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-2a923c86a96994ed",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/GlosBrea.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-b427eaf24e6c8641",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/CompSeas.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-784888984118f971",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/ThreDese1029.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-381bf0fe61398458",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/WeavMagi1191.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-82efe4fd54131da5",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/MindPixi1092.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-851e4ea1029d71d2",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/MarrMode.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-d8719c8faa19184b",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/BERT964.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-59067ef834f1abe7",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/Tomo988.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-7c2a9c997f4cd9d3",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Grie.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-1265c957e4eb57db",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/JapBox.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-86b84f64f69cf88d",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Suff1037.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-08a46f18d6678527",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/WorsWay913.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-eotw-34847e1faf98e34d",
+      "id": "historical-eotw-7c2a9c997f4cd9d3",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/ManHowd.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-0f801ccd7d6bab1d",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Fall936.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-05989d6280680e7e",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Afte1329.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-aa98b2cfa4b5cb14",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BettMan728.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-c0126e05567b6756",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Owl.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-31d6c91a4deaded6",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/PurpBalk.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Grie.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-6d1e2b1c9f36885d",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/Tone.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-86b84f64f69cf88d",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Suff1037.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-0f801ccd7d6bab1d",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Fall936.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-34847e1faf98e34d",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/ManHowd.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-05989d6280680e7e",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Afte1329.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-aa98b2cfa4b5cb14",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BettMan728.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-c0126e05567b6756",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Owl.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-dbc04a27e6c623e4",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/LosiTwic.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-eotw-40eea37a2060b07b",
+      "id": "historical-eotw-31d6c91a4deaded6",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BrokGlob890.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/PurpBalk.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-01bc14f72a5a6940",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/Wak.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-f2cc60df0fa7b171",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Blin.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-97bcea9dc212daa1",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/EntrGard1293.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-4611d9e84c02c796",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/Voicfrom1166.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-40eea37a2060b07b",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BrokGlob890.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-e738b02e981ba424",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/FlasBrig718.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-97bcea9dc212daa1",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/EntrGard1293.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-7c055e91657d6d7e",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/BraCat.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-f2cc60df0fa7b171",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Blin.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-b49f3a22912a9b39",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/KnocOut906.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-e942299bdb1b0590",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BigDeal.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-c025f3539182367e",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Colo.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-85383fb6a143e5a8",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/Dile.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
+      "ok": true
+    },
+    {
+      "id": "historical-eotw-c025f3539182367e",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Colo.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-121e743fc85d6eba",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/OnePoun.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-4e8cbbd3824e9f1f",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/GeneWash.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
       "id": "historical-eotw-1b26573516f53fd1",
       "sourceId": "historical-east-of-web",
       "url": "https://www.eastoftheweb.com/short-stories/UBooks/NeckSoul984.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     },
     {
-      "id": "historical-eotw-4949d8d2ad137a3b",
+      "id": "historical-eotw-e942299bdb1b0590",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/FishFor1364.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-7e51d6662ea95b22",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/TradPlac.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-ccac68e96a473122",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/UncoBed829.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
-      "ok": true
-    },
-    {
-      "id": "historical-eotw-0a06b79583237c2a",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Carv947.shtml",
-      "checkedAt": "2026-12-11T15:17:54.913Z",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BigDeal.shtml",
+      "checkedAt": "2026-12-12T09:42:48.678Z",
       "ok": true
     }
   ]
