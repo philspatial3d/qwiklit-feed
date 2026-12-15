@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "refreshedAt": "2026-12-14T14:22:22.378Z",
+  "refreshedAt": "2026-12-15T14:03:40.633Z",
   "sources": [
     {
       "id": "historical-standard-ebooks",
@@ -112,7 +112,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett"
     },
@@ -128,7 +128,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett"
     },
@@ -144,7 +144,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett"
     },
@@ -160,7 +160,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett"
     },
@@ -176,7 +176,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett"
     },
@@ -192,7 +192,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett"
     },
@@ -208,7 +208,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett"
     },
@@ -224,7 +224,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/anton-chekhov/short-fiction/constance-garnett"
     },
@@ -240,7 +240,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/james-joyce/dubliners"
     },
@@ -256,7 +256,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/james-joyce/dubliners"
     },
@@ -272,7 +272,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/james-joyce/dubliners"
     },
@@ -288,7 +288,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/james-joyce/dubliners"
     },
@@ -305,7 +305,7 @@
         "science fiction",
         "satire"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -321,7 +321,7 @@
         "science fiction",
         "satire"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -337,7 +337,7 @@
         "gothic",
         "psychological"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -352,7 +352,7 @@
       "genres": [
         "science fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -367,7 +367,7 @@
       "genres": [
         "humor"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -381,7 +381,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -397,7 +397,7 @@
         "literary",
         "Jazz Age"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction"
     },
@@ -414,7 +414,7 @@
         "literary",
         "Jazz Age"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction"
     },
@@ -431,7 +431,7 @@
         "literary",
         "Jazz Age"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction"
     },
@@ -448,7 +448,7 @@
         "literary",
         "Jazz Age"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://standardebooks.org/ebooks/f-scott-fitzgerald/short-fiction"
     },
@@ -527,7 +527,7 @@
         "literary",
         "Jazz Age"
       ],
-      "verifiedAt": "2026-12-13T04:36:21.129Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -559,7 +559,7 @@
         "gothic",
         "horror"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -575,7 +575,7 @@
         "gothic",
         "horror"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -591,7 +591,7 @@
         "gothic",
         "horror"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -607,7 +607,7 @@
         "gothic",
         "horror"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -623,7 +623,7 @@
         "gothic",
         "horror"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -639,7 +639,7 @@
         "Victorian",
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -655,7 +655,7 @@
         "Victorian",
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -671,7 +671,7 @@
         "Victorian",
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -687,7 +687,7 @@
         "Victorian",
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -702,7 +702,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -717,7 +717,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -732,7 +732,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -746,7 +746,7 @@
       "genres": [
         "humor"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -761,7 +761,7 @@
       "genres": [
         "gothic"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -775,7 +775,7 @@
       "genres": [
         "science fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -789,7 +789,7 @@
       "genres": [
         "literary"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -896,7 +896,7 @@
         "humor",
         "American literature"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only",
       "attributionUrl": "https://twain.lib.virginia.edu/about/txtindex.html"
     },
@@ -913,7 +913,7 @@
         "humor",
         "American literature"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -929,7 +929,7 @@
         "humor",
         "American literature"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -945,7 +945,7 @@
         "humor",
         "American literature"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -960,7 +960,7 @@
       "genres": [
         "science fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -975,21 +975,7 @@
       "genres": [
         "science fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-099745e360d01e9d",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/MontMani1242.shtml",
-      "title": "Monty’s Manifesto",
-      "author": "Eric Martinez",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1003,7 +989,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1017,7 +1003,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1031,7 +1017,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1045,7 +1031,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1059,7 +1045,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1073,217 +1059,49 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
-      "id": "historical-eotw-05fc9d20bb37cfd5",
+      "id": "historical-eotw-099745e360d01e9d",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/SundDinn1351.shtml",
-      "title": "Sunday Dinner",
-      "author": "Chris Barker",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/MontMani1242.shtml",
+      "title": "Monty’s Manifesto",
+      "author": "Eric Martinez",
       "form": "short_story",
       "era": "rediscovery",
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
-      "id": "historical-eotw-f4c6e1684c167fda",
+      "id": "historical-eotw-4aedee5ff836c679",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/OneSorr.shtml",
-      "title": "One For Sorrow",
-      "author": "Karin Gray",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Blue1168.shtml",
+      "title": "Blue",
+      "author": "Samuel Miller",
       "form": "short_story",
       "era": "rediscovery",
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
-      "id": "historical-eotw-0a06b79583237c2a",
+      "id": "historical-eotw-a99d3a87732c528f",
       "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Carv947.shtml",
-      "title": "Carveresque",
-      "author": "Andrew Jury",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/ThisProb.shtml",
+      "title": "This Is and Probably Will Be the History of the World",
+      "author": "Steve Finbow",
       "form": "short_story",
       "era": "rediscovery",
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-6c9f4000d5e1acb9",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/IndiOdys.shtml",
-      "title": "An Indian Odyssey",
-      "author": "David Iglehart",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-c3e9a0371619f06c",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/SitSun727.shtml",
-      "title": "To Sit in the Sun",
-      "author": "Joanna Leyland",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-0487fecc2aa09375",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/RambApha.shtml",
-      "title": "A Ramble In Aphasia",
-      "author": "O. Henry",
-      "form": "short_story",
-      "era": "classic",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-a2377409ab323406",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Bequ.shtml",
-      "title": "The $30,000 Bequest",
-      "author": "Mark Twain",
-      "form": "short_story",
-      "era": "classic",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-6bf1fee796af4bff",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Hobn.shtml",
-      "title": "Hobnail",
-      "author": "Crystal Arbogast",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-98877259ad327356",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/HanOve.shtml",
-      "title": "Hangover",
-      "author": "Ian Phillips",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-d28da7ba5238d5e2",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/SenaLife.shtml",
-      "title": "The Senator for Life Dreams on His Way Back Home",
-      "author": "Humberto Ramirez",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-af4028592e3490d5",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/HousDead.shtml",
-      "title": "The House Of The Dead Hand",
-      "author": "Edith Wharton",
-      "form": "short_story",
-      "era": "classic",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-75118f9536935da3",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/DeadTire1177.shtml",
-      "title": "Dead Tired",
-      "author": "William Heath",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-06e9eb87c8b8bfa3",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Shel1287.shtml",
-      "title": "Shellaig",
-      "author": "Isabel Miles",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-27cc416c97f547ca",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/FallNort.shtml",
-      "title": "Fall North",
-      "author": "Tim McLean",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-9b24c99522bc0a4f",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/PulpFict1250.shtml",
-      "title": "Pulp Fiction",
-      "author": "Andrew Jones",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1297,7 +1115,231 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-a4e39dce1058e8d3",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/BoriStor.shtml",
+      "title": "A Boring Story",
+      "author": "Anton Chekhov",
+      "form": "short_story",
+      "era": "classic",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-05fc9d20bb37cfd5",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/SundDinn1351.shtml",
+      "title": "Sunday Dinner",
+      "author": "Chris Barker",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-f4c6e1684c167fda",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/OneSorr.shtml",
+      "title": "One For Sorrow",
+      "author": "Karin Gray",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-0a06b79583237c2a",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Carv947.shtml",
+      "title": "Carveresque",
+      "author": "Andrew Jury",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-6c9f4000d5e1acb9",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/IndiOdys.shtml",
+      "title": "An Indian Odyssey",
+      "author": "David Iglehart",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-c3e9a0371619f06c",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/SitSun727.shtml",
+      "title": "To Sit in the Sun",
+      "author": "Joanna Leyland",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-0487fecc2aa09375",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/RambApha.shtml",
+      "title": "A Ramble In Aphasia",
+      "author": "O. Henry",
+      "form": "short_story",
+      "era": "classic",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-a2377409ab323406",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Bequ.shtml",
+      "title": "The $30,000 Bequest",
+      "author": "Mark Twain",
+      "form": "short_story",
+      "era": "classic",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-6bf1fee796af4bff",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Hobn.shtml",
+      "title": "Hobnail",
+      "author": "Crystal Arbogast",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-98877259ad327356",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/HanOve.shtml",
+      "title": "Hangover",
+      "author": "Ian Phillips",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-d28da7ba5238d5e2",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/SenaLife.shtml",
+      "title": "The Senator for Life Dreams on His Way Back Home",
+      "author": "Humberto Ramirez",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-af4028592e3490d5",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/HousDead.shtml",
+      "title": "The House Of The Dead Hand",
+      "author": "Edith Wharton",
+      "form": "short_story",
+      "era": "classic",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-75118f9536935da3",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/DeadTire1177.shtml",
+      "title": "Dead Tired",
+      "author": "William Heath",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-06e9eb87c8b8bfa3",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/Shel1287.shtml",
+      "title": "Shellaig",
+      "author": "Isabel Miles",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-27cc416c97f547ca",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/FallNort.shtml",
+      "title": "Fall North",
+      "author": "Tim McLean",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
+      "rightsMode": "metadata_only"
+    },
+    {
+      "id": "historical-eotw-9b24c99522bc0a4f",
+      "sourceId": "historical-east-of-web",
+      "url": "https://www.eastoftheweb.com/short-stories/UBooks/PulpFict1250.shtml",
+      "title": "Pulp Fiction",
+      "author": "Andrew Jones",
+      "form": "short_story",
+      "era": "rediscovery",
+      "genres": [
+        "fiction"
+      ],
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1311,7 +1353,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1325,7 +1367,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1339,7 +1381,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1353,7 +1395,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1367,7 +1409,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1381,7 +1423,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1395,7 +1437,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1409,7 +1451,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1423,7 +1465,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1437,7 +1479,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1451,7 +1493,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1465,7 +1507,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1479,7 +1521,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1493,7 +1535,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1507,7 +1549,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1521,7 +1563,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1535,7 +1577,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1549,7 +1591,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1563,7 +1605,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1577,7 +1619,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1591,7 +1633,7 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     },
     {
@@ -1605,108 +1647,80 @@
       "genres": [
         "fiction"
       ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-31d6c91a4deaded6",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/PurpBalk.shtml",
-      "title": "The Purple Of The Balkan Kings",
-      "author": "Saki",
-      "form": "short_story",
-      "era": "classic",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
-      "rightsMode": "metadata_only"
-    },
-    {
-      "id": "historical-eotw-dbc04a27e6c623e4",
-      "sourceId": "historical-east-of-web",
-      "url": "https://www.eastoftheweb.com/short-stories/UBooks/LosiTwic.shtml",
-      "title": "Losing Her Twice",
-      "author": "Glynis Gertsch",
-      "form": "short_story",
-      "era": "rediscovery",
-      "genres": [
-        "fiction"
-      ],
-      "verifiedAt": "2026-12-14T14:22:22.378Z",
+      "verifiedAt": "2026-12-15T14:03:40.633Z",
       "rightsMode": "metadata_only"
     }
   ],
   "sourceStatus": [
     {
       "sourceId": "historical-standard-ebooks",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 16,
       "failed": 0
     },
     {
       "sourceId": "historical-wikisource",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 6,
       "failed": 0
     },
     {
       "sourceId": "historical-lit2go",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 0,
       "failed": 4
     },
     {
       "sourceId": "historical-library-of-america",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
-      "successful": 0,
-      "failed": 2
+      "checkedAt": "2026-12-15T14:03:40.633Z",
+      "successful": 1,
+      "failed": 1
     },
     {
       "sourceId": "historical-poe-society",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 5,
       "failed": 0
     },
     {
       "sourceId": "historical-george-eliot",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 4,
       "failed": 0
     },
     {
       "sourceId": "historical-kate-chopin",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 3,
       "failed": 0
     },
     {
       "sourceId": "historical-east-of-web",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 52,
       "failed": 0
     },
     {
       "sourceId": "historical-peter-watts",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 0,
       "failed": 3
     },
     {
       "sourceId": "historical-docsouth",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 0,
       "failed": 3
     },
     {
       "sourceId": "historical-uva-twain",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 4,
       "failed": 0
     },
     {
       "sourceId": "historical-lightspeed",
-      "checkedAt": "2026-12-14T14:22:22.378Z",
+      "checkedAt": "2026-12-15T14:03:40.633Z",
       "successful": 2,
       "failed": 0
     }
